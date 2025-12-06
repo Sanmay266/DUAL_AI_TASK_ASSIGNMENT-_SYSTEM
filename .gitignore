@@ -1,0 +1,34 @@
+# 🧠 Python cache and environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.joblib
+
+# 🔒 Environment folders
+venv/
+.venv/
+.env
+.env.bak
+
+# 🧪 Logs and outputs
+outputs/*.csv
+outputs/*.xlsx
+outputs/*.pkl
+outputs/*.joblib
+outputs/*.txt
+
+# Model check points / temp
+*.tmp
+*.log
+
+# 📊 Datasets (optional - uncomment if sensitive)
+# data/*.csv
+# data/*.xlsx
+
+# 💻 Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
